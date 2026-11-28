@@ -239,6 +239,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-28T10:43:58.618532+00:00"
+    },
+    "1OyI98mBnozIKKR48sS91SAjcIKEwqeeu": {
+      "name": "shower-curtain-mildew-hack-thumb.mp4",
+      "yt_id": "ZYuVdXA_QPg",
+      "yt_url": "https://youtu.be/ZYuVdXA_QPg",
+      "title": "The secret to a spotless shower curtain! #Shorts",
+      "topic": "Cleaning Hacks",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#bathroomcleaning"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-28T21:51:24.661781+00:00"
     }
   },
   "history": [
@@ -369,6 +384,14 @@
       "topic": "Cleaning hacks",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-28T10:43:58.618532+00:00"
+    },
+    {
+      "drive_id": "1OyI98mBnozIKKR48sS91SAjcIKEwqeeu",
+      "yt_id": "ZYuVdXA_QPg",
+      "title": "The secret to a spotless shower curtain! #Shorts",
+      "topic": "Cleaning Hacks",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-28T21:51:24.661781+00:00"
     }
   ]
 }
