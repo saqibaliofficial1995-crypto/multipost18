@@ -254,6 +254,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-28T21:51:24.661781+00:00"
+    },
+    "1OdDsNrGJhtJ07CCvMRBCbrjSiKl92rzq": {
+      "name": "bathtub-ring-hack-thumb.mp4",
+      "yt_id": "JpTK2Cvqc3w",
+      "yt_url": "https://youtu.be/JpTK2Cvqc3w",
+      "title": "The secret to a sparkling tub in seconds! #Shorts",
+      "topic": "Bathroom cleaning hacks",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#bakingsoda"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-29T10:48:40.812861+00:00"
     }
   },
   "history": [
@@ -392,6 +407,14 @@
       "topic": "Cleaning Hacks",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-28T21:51:24.661781+00:00"
+    },
+    {
+      "drive_id": "1OdDsNrGJhtJ07CCvMRBCbrjSiKl92rzq",
+      "yt_id": "JpTK2Cvqc3w",
+      "title": "The secret to a sparkling tub in seconds! #Shorts",
+      "topic": "Bathroom cleaning hacks",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-29T10:48:40.812861+00:00"
     }
   ]
 }
