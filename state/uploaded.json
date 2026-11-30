@@ -284,6 +284,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-29T21:54:26.306780+00:00"
+    },
+    "1xkY8ockAoz2soTrMg8bniWxmOcwgZOT-": {
+      "name": "hairbrush-clean-hack-thumb.mp4",
+      "yt_id": "sXtD2jcV9Mk",
+      "yt_url": "https://youtu.be/sXtD2jcV9Mk",
+      "title": "The secret to a spotless hairbrush! #Shorts",
+      "topic": "Cleaning hacks",
+      "tags_count": 12,
+      "hashtags": [
+        "#cleaning",
+        "#hacks",
+        "#shorts"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-30T12:01:36.667604+00:00"
     }
   },
   "history": [
@@ -438,6 +453,14 @@
       "topic": "Cleaning Hacks",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-29T21:54:26.306780+00:00"
+    },
+    {
+      "drive_id": "1xkY8ockAoz2soTrMg8bniWxmOcwgZOT-",
+      "yt_id": "sXtD2jcV9Mk",
+      "title": "The secret to a spotless hairbrush! #Shorts",
+      "topic": "Cleaning hacks",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-30T12:01:36.667604+00:00"
     }
   ]
 }
