@@ -314,6 +314,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-01T04:52:50.900088+00:00"
+    },
+    "1iZprFqmD709bivSm5QMyGiqGIMTOizNh": {
+      "name": "closet-musty-hack-thumb.mp4",
+      "yt_id": "klMpPHAjz7g",
+      "yt_url": "https://youtu.be/klMpPHAjz7g",
+      "title": "The secret to a fresh-smelling closet! #Shorts",
+      "topic": "Cleaning Hacks",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#lifehacks"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-02T06:00:32.201640+00:00"
     }
   },
   "history": [
@@ -484,6 +499,14 @@
       "topic": "Cleaning Hacks",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-01T04:52:50.900088+00:00"
+    },
+    {
+      "drive_id": "1iZprFqmD709bivSm5QMyGiqGIMTOizNh",
+      "yt_id": "klMpPHAjz7g",
+      "title": "The secret to a fresh-smelling closet! #Shorts",
+      "topic": "Cleaning Hacks",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-02T06:00:32.201640+00:00"
     }
   ]
 }
