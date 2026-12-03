@@ -329,6 +329,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-02T06:00:32.201640+00:00"
+    },
+    "1Vwk0DJqZlSaHbIl3MFitCac7_M1XdAf5": {
+      "name": "wood-furniture-polish-hack-thumb.mp4",
+      "yt_id": "VBeJvg_Eui4",
+      "yt_url": "https://youtu.be/VBeJvg_Eui4",
+      "title": "This cleaning trick is actually insane! #Shorts",
+      "topic": "Furniture restoration",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#furniture"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-03T10:30:25.006934+00:00"
     }
   },
   "history": [
@@ -507,6 +522,14 @@
       "topic": "Cleaning Hacks",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-02T06:00:32.201640+00:00"
+    },
+    {
+      "drive_id": "1Vwk0DJqZlSaHbIl3MFitCac7_M1XdAf5",
+      "yt_id": "VBeJvg_Eui4",
+      "title": "This cleaning trick is actually insane! #Shorts",
+      "topic": "Furniture restoration",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-03T10:30:25.006934+00:00"
     }
   ]
 }
