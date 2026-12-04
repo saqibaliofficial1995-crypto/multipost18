@@ -344,6 +344,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-03T10:30:25.006934+00:00"
+    },
+    "1CCYngwmk1FeThHMg3e_Ltv86AcqVxg6A": {
+      "name": "stainless-sink-shine-hack-thumb.mp4",
+      "yt_id": "Ev9e4rIV1WY",
+      "yt_url": "https://youtu.be/Ev9e4rIV1WY",
+      "title": "The secret to a spotless sink in seconds! #Shorts",
+      "topic": "animated cleaning hack",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#kitchentips"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-04T08:41:06.387808+00:00"
     }
   },
   "history": [
@@ -530,6 +545,14 @@
       "topic": "Furniture restoration",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-03T10:30:25.006934+00:00"
+    },
+    {
+      "drive_id": "1CCYngwmk1FeThHMg3e_Ltv86AcqVxg6A",
+      "yt_id": "Ev9e4rIV1WY",
+      "title": "The secret to a spotless sink in seconds! #Shorts",
+      "topic": "animated cleaning hack",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-04T08:41:06.387808+00:00"
     }
   ]
 }
