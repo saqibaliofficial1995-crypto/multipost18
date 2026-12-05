@@ -374,6 +374,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-04T22:06:38.817734+00:00"
+    },
+    "17QoXwM4Y9hCHFhLNYwbbyUXnEE_CvQHX": {
+      "name": "floor-scuff-marks-hack-thumb.mp4",
+      "yt_id": "A4L8BvIsM4Q",
+      "yt_url": "https://youtu.be/A4L8BvIsM4Q",
+      "title": "The secret to spotless floors in seconds! #Shorts",
+      "topic": "Cleaning Hacks",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#bakingsoda"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-05T11:00:37.093147+00:00"
     }
   },
   "history": [
@@ -576,6 +591,14 @@
       "topic": "Cleaning Hacks",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-04T22:06:38.817734+00:00"
+    },
+    {
+      "drive_id": "17QoXwM4Y9hCHFhLNYwbbyUXnEE_CvQHX",
+      "yt_id": "A4L8BvIsM4Q",
+      "title": "The secret to spotless floors in seconds! #Shorts",
+      "topic": "Cleaning Hacks",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-05T11:00:37.093147+00:00"
     }
   ]
 }
