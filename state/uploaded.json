@@ -404,6 +404,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-05T21:58:39.507381+00:00"
+    },
+    "1dfnewgI8cY8nO6bYl7C-QAC6xoiVP7Cz": {
+      "name": "cloudy-vase-hack-thumb.mp4",
+      "yt_id": "cW_Yh3hZiwE",
+      "yt_url": "https://youtu.be/cW_Yh3hZiwE",
+      "title": "The secret to a crystal clear vase! #Shorts",
+      "topic": "Cleaning Hacks",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#satisfying"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-06T10:41:30.654897+00:00"
     }
   },
   "history": [
@@ -622,6 +637,14 @@
       "topic": "Cleaning Hacks",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-05T21:58:39.507381+00:00"
+    },
+    {
+      "drive_id": "1dfnewgI8cY8nO6bYl7C-QAC6xoiVP7Cz",
+      "yt_id": "cW_Yh3hZiwE",
+      "title": "The secret to a crystal clear vase! #Shorts",
+      "topic": "Cleaning Hacks",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-06T10:41:30.654897+00:00"
     }
   ]
 }
