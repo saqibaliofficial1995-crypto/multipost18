@@ -434,6 +434,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-06T22:00:53.858802+00:00"
+    },
+    "1QDV5J5DZK5PMbA0D5f_cguyvroqBDLQE": {
+      "name": "wooden-spoons-hack-thumb.mp4",
+      "yt_id": "WRq8SzU86Ac",
+      "yt_url": "https://youtu.be/WRq8SzU86Ac",
+      "title": "The secret to fixing old wooden spoons! #Shorts",
+      "topic": "Kitchen Restoration",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#kitchenhacks",
+        "#cleaningtips"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-07T11:54:12.823371+00:00"
     }
   },
   "history": [
@@ -668,6 +683,14 @@
       "topic": "Kitchen cleaning hacks",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-06T22:00:53.858802+00:00"
+    },
+    {
+      "drive_id": "1QDV5J5DZK5PMbA0D5f_cguyvroqBDLQE",
+      "yt_id": "WRq8SzU86Ac",
+      "title": "The secret to fixing old wooden spoons! #Shorts",
+      "topic": "Kitchen Restoration",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-07T11:54:12.823371+00:00"
     }
   ]
 }
