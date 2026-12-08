@@ -464,6 +464,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-08T03:42:31.198248+00:00"
+    },
+    "1Iq1HICmzPQmx5goaego3nO27N5tsIt8l": {
+      "name": "window-tracks-hack-thumb.mp4",
+      "yt_id": "0-hpI37N-gU",
+      "yt_url": "https://youtu.be/0-hpI37N-gU",
+      "title": "The secret to spotless window tracks! #Shorts",
+      "topic": "Cleaning hacks",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#satisfying"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-08T20:42:50.668966+00:00"
     }
   },
   "history": [
@@ -714,6 +729,14 @@
       "topic": "Curtain Cleaning Hacks",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-08T03:42:31.198248+00:00"
+    },
+    {
+      "drive_id": "1Iq1HICmzPQmx5goaego3nO27N5tsIt8l",
+      "yt_id": "0-hpI37N-gU",
+      "title": "The secret to spotless window tracks! #Shorts",
+      "topic": "Cleaning hacks",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-08T20:42:50.668966+00:00"
     }
   ]
 }
