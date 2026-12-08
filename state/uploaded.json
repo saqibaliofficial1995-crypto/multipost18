@@ -449,6 +449,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-07T11:54:12.823371+00:00"
+    },
+    "1NLdFxvXHyVs_1-CFOwKlNy_8ZI7W9zk4": {
+      "name": "curtains-freshen-hack-thumb.mp4",
+      "yt_id": "jjsPWAQoPg4",
+      "yt_url": "https://youtu.be/jjsPWAQoPg4",
+      "title": "The secret to spotless curtains in seconds! #Shorts",
+      "topic": "Curtain Cleaning Hacks",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#hometips"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-08T03:42:31.198248+00:00"
     }
   },
   "history": [
@@ -691,6 +706,14 @@
       "topic": "Kitchen Restoration",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-07T11:54:12.823371+00:00"
+    },
+    {
+      "drive_id": "1NLdFxvXHyVs_1-CFOwKlNy_8ZI7W9zk4",
+      "yt_id": "jjsPWAQoPg4",
+      "title": "The secret to spotless curtains in seconds! #Shorts",
+      "topic": "Curtain Cleaning Hacks",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-08T03:42:31.198248+00:00"
     }
   ]
 }
