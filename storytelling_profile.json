@@ -14,5 +14,30 @@
   "watermark": "@mshazelhacks",
   "original_audio_volume": 0.16,
   "voiceover_volume": 1.28,
-  "style": "Read aloud in a bright, helpful, snappy woman's voice with lively life-hack energy, sharing a clever kitchen trick:"
+  "style": "Read aloud in a bright, helpful, snappy woman's voice with lively life-hack energy, sharing a clever kitchen trick:",
+  "visual": {
+    "style_label": "Life-Hack Underline \u2022 FreeSans Lime Green (Lower)",
+    "caption_mode": "clean_underline",
+    "font_name": "FreeSans",
+    "font_size": 54,
+    "primary_color": "&H00FFFFFF&",
+    "highlight_color": "&H0040FF80&",
+    "outline_color": "&H00001808&",
+    "bold": true,
+    "italic": false,
+    "border_style": 1,
+    "outline": 5,
+    "shadow": 2,
+    "alignment": 2,
+    "margin_v": 380,
+    "margin_lr": 90,
+    "text_case": "title",
+    "words_per_chunk": 3,
+    "max_chars": 23,
+    "watermark": "Ms. Hazel Hacks",
+    "wm_align": 9,
+    "wm_margin_v": 130,
+    "wm_margin_lr": 55,
+    "wm_size": 28
+  }
 }
