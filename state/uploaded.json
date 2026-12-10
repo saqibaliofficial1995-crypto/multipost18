@@ -494,6 +494,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-09T15:15:17.144915+00:00"
+    },
+    "1h4DdSpQVi2LlTa50vWhW2WybG7aYc0oF": {
+      "name": "fridge-door-seal-mould-hack-thumb.mp4",
+      "yt_id": "sauq5jy1e5U",
+      "yt_url": "https://youtu.be/sauq5jy1e5U",
+      "title": "The fridge hack that actually works! #Shorts",
+      "topic": "Fridge Cleaning",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#fridgetips"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-10T17:08:24.940480+00:00"
     }
   },
   "history": [
@@ -760,6 +775,14 @@
       "topic": "Cleaning hacks",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-09T15:15:17.144915+00:00"
+    },
+    {
+      "drive_id": "1h4DdSpQVi2LlTa50vWhW2WybG7aYc0oF",
+      "yt_id": "sauq5jy1e5U",
+      "title": "The fridge hack that actually works! #Shorts",
+      "topic": "Fridge Cleaning",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-10T17:08:24.940480+00:00"
     }
   ]
 }
