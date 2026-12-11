@@ -509,6 +509,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-10T17:08:24.940480+00:00"
+    },
+    "11FQsy6Hqm79FJjlQ5Veb5HpQG3GubdCG": {
+      "name": "freezer-frost-hack-thumb.mp4",
+      "yt_id": "q89XfarwFc4",
+      "yt_url": "https://youtu.be/q89XfarwFc4",
+      "title": "The secret to a frost-free freezer! #Shorts",
+      "topic": "Freezer cleaning hack",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#freezer"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-11T18:32:25.037300+00:00"
     }
   },
   "history": [
@@ -783,6 +798,14 @@
       "topic": "Fridge Cleaning",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-10T17:08:24.940480+00:00"
+    },
+    {
+      "drive_id": "11FQsy6Hqm79FJjlQ5Veb5HpQG3GubdCG",
+      "yt_id": "q89XfarwFc4",
+      "title": "The secret to a frost-free freezer! #Shorts",
+      "topic": "Freezer cleaning hack",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-11T18:32:25.037300+00:00"
     }
   ]
 }
