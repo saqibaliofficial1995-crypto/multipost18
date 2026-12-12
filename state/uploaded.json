@@ -524,6 +524,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-11T18:32:25.037300+00:00"
+    },
+    "1Syd2rS6p0IWd329GLjrgggIF8Fjy8CBY": {
+      "name": "washer-seal-hack-thumb.mp4",
+      "yt_id": "stv-IBgt7rM",
+      "yt_url": "https://youtu.be/stv-IBgt7rM",
+      "title": "The secret to a spotless washer seal! #Shorts",
+      "topic": "Household Cleaning",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#satisfying"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-12T17:10:06.964430+00:00"
     }
   },
   "history": [
@@ -806,6 +821,14 @@
       "topic": "Freezer cleaning hack",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-11T18:32:25.037300+00:00"
+    },
+    {
+      "drive_id": "1Syd2rS6p0IWd329GLjrgggIF8Fjy8CBY",
+      "yt_id": "stv-IBgt7rM",
+      "title": "The secret to a spotless washer seal! #Shorts",
+      "topic": "Household Cleaning",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-12T17:10:06.964430+00:00"
     }
   ]
 }
