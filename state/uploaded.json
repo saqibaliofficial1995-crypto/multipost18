@@ -539,6 +539,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-12T17:10:06.964430+00:00"
+    },
+    "1qGK0OxRNdvwaMOT55vvMcdWIPCPbfQvD": {
+      "name": "detergent-drawer-hack-thumb.mp4",
+      "yt_id": "SPjDRp1Zm2I",
+      "yt_url": "https://youtu.be/SPjDRp1Zm2I",
+      "title": "The secret to a spotless laundry basket! #Shorts",
+      "topic": "Cleaning Hacks",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#satisfying"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-13T16:25:20.463579+00:00"
     }
   },
   "history": [
@@ -829,6 +844,14 @@
       "topic": "Household Cleaning",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-12T17:10:06.964430+00:00"
+    },
+    {
+      "drive_id": "1qGK0OxRNdvwaMOT55vvMcdWIPCPbfQvD",
+      "yt_id": "SPjDRp1Zm2I",
+      "title": "The secret to a spotless laundry basket! #Shorts",
+      "topic": "Cleaning Hacks",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-13T16:25:20.463579+00:00"
     }
   ]
 }
