@@ -554,6 +554,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-13T16:25:20.463579+00:00"
+    },
+    "1bJoESa1g_r0oi06UgmGbod_PruHoS8iP": {
+      "name": "dryer-drum-hack-thumb.mp4",
+      "yt_id": "SP8tvn_OYFo",
+      "yt_url": "https://youtu.be/SP8tvn_OYFo",
+      "title": "The secret to a fresh-smelling dryer #Shorts",
+      "topic": "Laundry cleaning hacks",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaning",
+        "#laundry"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-14T17:51:25.799761+00:00"
     }
   },
   "history": [
@@ -852,6 +867,14 @@
       "topic": "Cleaning Hacks",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-13T16:25:20.463579+00:00"
+    },
+    {
+      "drive_id": "1bJoESa1g_r0oi06UgmGbod_PruHoS8iP",
+      "yt_id": "SP8tvn_OYFo",
+      "title": "The secret to a fresh-smelling dryer #Shorts",
+      "topic": "Laundry cleaning hacks",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-14T17:51:25.799761+00:00"
     }
   ]
 }
