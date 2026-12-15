@@ -569,6 +569,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-14T17:51:25.799761+00:00"
+    },
+    "1ABUB3d59dhV6JF-s5obg3wepHj22OC7M": {
+      "name": "mug-coffee-stains-hack-thumb.mp4",
+      "yt_id": "V76WBO5TiQo",
+      "yt_url": "https://youtu.be/V76WBO5TiQo",
+      "title": "The secret to a spotless mug in seconds! #Shorts",
+      "topic": "Kitchen cleaning hacks",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#kitchenhacks"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-15T21:59:10.627448+00:00"
     }
   },
   "history": [
@@ -875,6 +890,14 @@
       "topic": "Laundry cleaning hacks",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-14T17:51:25.799761+00:00"
+    },
+    {
+      "drive_id": "1ABUB3d59dhV6JF-s5obg3wepHj22OC7M",
+      "yt_id": "V76WBO5TiQo",
+      "title": "The secret to a spotless mug in seconds! #Shorts",
+      "topic": "Kitchen cleaning hacks",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-15T21:59:10.627448+00:00"
     }
   ]
 }
