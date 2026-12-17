@@ -629,6 +629,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-17T08:43:40.661069+00:00"
+    },
+    "18y3XxiwVCMRelRuSBxmSUu_dnHBnRa7H": {
+      "name": "stovetop-burner-grates-hack-thumb.mp4",
+      "yt_id": "I3Fu924Xkmk",
+      "yt_url": "https://youtu.be/I3Fu924Xkmk",
+      "title": "The ultimate kitchen cleaning hack! #Shorts",
+      "topic": "Kitchen cleaning",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaning",
+        "#satisfying"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-17T19:12:29.432026+00:00"
     }
   },
   "history": [
@@ -967,6 +982,14 @@
       "topic": "Kitchen cleaning hacks",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-17T08:43:40.661069+00:00"
+    },
+    {
+      "drive_id": "18y3XxiwVCMRelRuSBxmSUu_dnHBnRa7H",
+      "yt_id": "I3Fu924Xkmk",
+      "title": "The ultimate kitchen cleaning hack! #Shorts",
+      "topic": "Kitchen cleaning",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-17T19:12:29.432026+00:00"
     }
   ]
 }
