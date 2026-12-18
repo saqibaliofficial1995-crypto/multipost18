@@ -659,6 +659,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-18T08:38:00.865871+00:00"
+    },
+    "1xjUkt1BY7ZVKE7fNzJIA1lzf6RAsTUEc": {
+      "name": "range-hood-exterior-hack-thumb.mp4",
+      "yt_id": "sWO5IDNdqlc",
+      "yt_url": "https://youtu.be/sWO5IDNdqlc",
+      "title": "The secret to a spotless range hood #Shorts",
+      "topic": "Kitchen cleaning",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaning",
+        "#kitchenhacks"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-18T19:10:13.891457+00:00"
     }
   },
   "history": [
@@ -1013,6 +1028,14 @@
       "topic": "Kitchen cleaning hacks",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-18T08:38:00.865871+00:00"
+    },
+    {
+      "drive_id": "1xjUkt1BY7ZVKE7fNzJIA1lzf6RAsTUEc",
+      "yt_id": "sWO5IDNdqlc",
+      "title": "The secret to a spotless range hood #Shorts",
+      "topic": "Kitchen cleaning",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-18T19:10:13.891457+00:00"
     }
   ]
 }
