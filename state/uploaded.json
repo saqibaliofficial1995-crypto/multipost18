@@ -674,6 +674,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-18T19:10:13.891457+00:00"
+    },
+    "1p2rpvTPDQ0ANsByHDHLEEGZVF6Pp1SOI": {
+      "name": "baseboards-dust-hack-thumb.mp4",
+      "yt_id": "Qccvmblel-8",
+      "yt_url": "https://youtu.be/Qccvmblel-8",
+      "title": "The secret to dust-free baseboards! #Shorts",
+      "topic": "Cleaning Hacks",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#hometips"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-19T08:19:39.547001+00:00"
     }
   },
   "history": [
@@ -1036,6 +1051,14 @@
       "topic": "Kitchen cleaning",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-18T19:10:13.891457+00:00"
+    },
+    {
+      "drive_id": "1p2rpvTPDQ0ANsByHDHLEEGZVF6Pp1SOI",
+      "yt_id": "Qccvmblel-8",
+      "title": "The secret to dust-free baseboards! #Shorts",
+      "topic": "Cleaning Hacks",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-19T08:19:39.547001+00:00"
     }
   ]
 }
