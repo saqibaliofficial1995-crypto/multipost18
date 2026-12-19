@@ -704,6 +704,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-19T14:28:25.429616+00:00"
+    },
+    "1YUxcUGO4S8gDJA-2Ua4v2-Z6ftFZ55TY": {
+      "name": "door-handles-hack-thumb.mp4",
+      "yt_id": "NQ3w9L0Vdmc",
+      "yt_url": "https://youtu.be/NQ3w9L0Vdmc",
+      "title": "The secret to spotless door handles! #Shorts",
+      "topic": "Cleaning Hacks",
+      "tags_count": 12,
+      "hashtags": [
+        "#cleaning",
+        "#hacks",
+        "#shorts"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-19T18:41:53.246585+00:00"
     }
   },
   "history": [
@@ -1082,6 +1097,14 @@
       "topic": "Cleaning and dusting",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-19T14:28:25.429616+00:00"
+    },
+    {
+      "drive_id": "1YUxcUGO4S8gDJA-2Ua4v2-Z6ftFZ55TY",
+      "yt_id": "NQ3w9L0Vdmc",
+      "title": "The secret to spotless door handles! #Shorts",
+      "topic": "Cleaning Hacks",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-19T18:41:53.246585+00:00"
     }
   ]
 }
