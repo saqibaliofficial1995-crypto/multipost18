@@ -689,6 +689,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-19T08:19:39.547001+00:00"
+    },
+    "1wKZ-rHDQbFMwzxMp9pEP2Hwx3xUgOvGm": {
+      "name": "ceiling-cobwebs-hack-thumb.mp4",
+      "yt_id": "FnFUfTS90qs",
+      "yt_url": "https://youtu.be/FnFUfTS90qs",
+      "title": "She found something weird in the dust! #Shorts",
+      "topic": "Cleaning and dusting",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaning",
+        "#satisfying"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-19T14:28:25.429616+00:00"
     }
   },
   "history": [
@@ -1059,6 +1074,14 @@
       "topic": "Cleaning Hacks",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-19T08:19:39.547001+00:00"
+    },
+    {
+      "drive_id": "1wKZ-rHDQbFMwzxMp9pEP2Hwx3xUgOvGm",
+      "yt_id": "FnFUfTS90qs",
+      "title": "She found something weird in the dust! #Shorts",
+      "topic": "Cleaning and dusting",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-19T14:28:25.429616+00:00"
     }
   ]
 }
