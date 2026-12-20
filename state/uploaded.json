@@ -734,6 +734,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-20T08:35:04.352073+00:00"
+    },
+    "1IQ-vOu1jdwTw0nH5EasqiC5cwXw5pE9V": {
+      "name": "bath-mat-mildew-hack-thumb.mp4",
+      "yt_id": "C1mqeSfb3kg",
+      "yt_url": "https://youtu.be/C1mqeSfb3kg",
+      "title": "Stop throwing away your dirty towels! #Shorts",
+      "topic": "Cleaning Hacks",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#vinegar"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-20T18:42:50.924505+00:00"
     }
   },
   "history": [
@@ -1128,6 +1143,14 @@
       "topic": "Leather sofa cleaning",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-20T08:35:04.352073+00:00"
+    },
+    {
+      "drive_id": "1IQ-vOu1jdwTw0nH5EasqiC5cwXw5pE9V",
+      "yt_id": "C1mqeSfb3kg",
+      "title": "Stop throwing away your dirty towels! #Shorts",
+      "topic": "Cleaning Hacks",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-20T18:42:50.924505+00:00"
     }
   ]
 }
