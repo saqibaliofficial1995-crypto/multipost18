@@ -764,6 +764,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-21T09:24:41.485011+00:00"
+    },
+    "1Cyxt29w2OPoUu1n4IcZo-sbie0S_GgA5": {
+      "name": "greasy-baking-tray-hack-thumb.mp4",
+      "yt_id": "oAF6kC67J84",
+      "yt_url": "https://youtu.be/oAF6kC67J84",
+      "title": "The secret to a spotless pan in seconds #Shorts",
+      "topic": "Kitchen Cleaning Hacks",
+      "tags_count": 12,
+      "hashtags": [
+        "#cleaning",
+        "#hacks",
+        "#shorts"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-21T22:11:45.435903+00:00"
     }
   },
   "history": [
@@ -1174,6 +1189,14 @@
       "topic": "Pantry cleaning",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-21T09:24:41.485011+00:00"
+    },
+    {
+      "drive_id": "1Cyxt29w2OPoUu1n4IcZo-sbie0S_GgA5",
+      "yt_id": "oAF6kC67J84",
+      "title": "The secret to a spotless pan in seconds #Shorts",
+      "topic": "Kitchen Cleaning Hacks",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-21T22:11:45.435903+00:00"
     }
   ]
 }
