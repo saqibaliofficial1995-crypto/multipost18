@@ -839,6 +839,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-23T20:05:13.866607+00:00"
+    },
+    "1GE10BIjBcXzcDhKXKdDGU78y0HvNWKTP": {
+      "name": "fridge-shelf-hack-thumb.mp4",
+      "yt_id": "uSCeBPVMw3U",
+      "yt_url": "https://youtu.be/uSCeBPVMw3U",
+      "title": "The secret to a spotless fridge in seconds #Shorts",
+      "topic": "Kitchen Cleaning",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaning",
+        "#fridgetips"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-24T09:08:24.473309+00:00"
     }
   },
   "history": [
@@ -1289,6 +1304,14 @@
       "topic": "sink cleaning hack",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-23T20:05:13.866607+00:00"
+    },
+    {
+      "drive_id": "1GE10BIjBcXzcDhKXKdDGU78y0HvNWKTP",
+      "yt_id": "uSCeBPVMw3U",
+      "title": "The secret to a spotless fridge in seconds #Shorts",
+      "topic": "Kitchen Cleaning",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-24T09:08:24.473309+00:00"
     }
   ]
 }
