@@ -899,6 +899,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-25T20:01:13.799358+00:00"
+    },
+    "1l4r9uxetcHdruos7WR2T4Kl_n8KogsrV": {
+      "name": "exhaust-fan-hack-thumb.mp4",
+      "yt_id": "IdaaRXOInls",
+      "yt_url": "https://youtu.be/IdaaRXOInls",
+      "title": "The secret to a spotless bathroom in seconds #Shorts",
+      "topic": "bathroom cleaning hacks",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#bathroomtips"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-26T08:54:57.816240+00:00"
     }
   },
   "history": [
@@ -1381,6 +1396,14 @@
       "topic": "Bathroom cleaning hack",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-25T20:01:13.799358+00:00"
+    },
+    {
+      "drive_id": "1l4r9uxetcHdruos7WR2T4Kl_n8KogsrV",
+      "yt_id": "IdaaRXOInls",
+      "title": "The secret to a spotless bathroom in seconds #Shorts",
+      "topic": "bathroom cleaning hacks",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-26T08:54:57.816240+00:00"
     }
   ]
 }
