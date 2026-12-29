@@ -1004,6 +1004,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-29T09:52:13.064410+00:00"
+    },
+    "1WRK7KfgsDvoAdRssO5UdduwWyjfbg5FY": {
+      "name": "tv-screen-dust-hack-thumb.mp4",
+      "yt_id": "iZp42ooIUtA",
+      "yt_url": "https://youtu.be/iZp42ooIUtA",
+      "title": "The secret to a spotless screen! #Shorts",
+      "topic": "Cleaning Tips",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaninghacks",
+        "#satisfying"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-29T21:27:10.248809+00:00"
     }
   },
   "history": [
@@ -1542,6 +1557,14 @@
       "topic": "Cleaning hacks",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-29T09:52:13.064410+00:00"
+    },
+    {
+      "drive_id": "1WRK7KfgsDvoAdRssO5UdduwWyjfbg5FY",
+      "yt_id": "iZp42ooIUtA",
+      "title": "The secret to a spotless screen! #Shorts",
+      "topic": "Cleaning Tips",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-29T21:27:10.248809+00:00"
     }
   ]
 }
