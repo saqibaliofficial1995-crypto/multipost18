@@ -1094,6 +1094,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2027-01-01T10:01:31.436458+00:00"
+    },
+    "11EcWfJ_mgPCypoZWKrQlCN0EGp1b2-3e": {
+      "name": "plant-leaves-dust-hack-thumb.mp4",
+      "yt_id": "uza2RNkeUT8",
+      "yt_url": "https://youtu.be/uza2RNkeUT8",
+      "title": "The secret to a happy plant! #Shorts",
+      "topic": "plant care",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#plantcare",
+        "#cleaning"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2027-01-01T21:26:45.237033+00:00"
     }
   },
   "history": [
@@ -1680,6 +1695,14 @@
       "topic": "Cleaning hacks",
       "drive_removal": "unlinked",
       "timestamp": "2027-01-01T10:01:31.436458+00:00"
+    },
+    {
+      "drive_id": "11EcWfJ_mgPCypoZWKrQlCN0EGp1b2-3e",
+      "yt_id": "uza2RNkeUT8",
+      "title": "The secret to a happy plant! #Shorts",
+      "topic": "plant care",
+      "drive_removal": "unlinked",
+      "timestamp": "2027-01-01T21:26:45.237033+00:00"
     }
   ]
 }
