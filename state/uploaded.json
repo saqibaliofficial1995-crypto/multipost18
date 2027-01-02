@@ -1109,6 +1109,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2027-01-01T21:26:45.237033+00:00"
+    },
+    "1d-888w-I87dRX_H4CElauVluvEqzCybg": {
+      "name": "scuffed-wooden-floor-hack-thumb.mp4",
+      "yt_id": "tm-8jCCmAos",
+      "yt_url": "https://youtu.be/tm-8jCCmAos",
+      "title": "This cleaning hack is actually insane! #Shorts",
+      "topic": "Cleaning Hacks",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cleaning",
+        "#lifehacks"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2027-01-02T09:28:46.737379+00:00"
     }
   },
   "history": [
@@ -1703,6 +1718,14 @@
       "topic": "plant care",
       "drive_removal": "unlinked",
       "timestamp": "2027-01-01T21:26:45.237033+00:00"
+    },
+    {
+      "drive_id": "1d-888w-I87dRX_H4CElauVluvEqzCybg",
+      "yt_id": "tm-8jCCmAos",
+      "title": "This cleaning hack is actually insane! #Shorts",
+      "topic": "Cleaning Hacks",
+      "drive_removal": "unlinked",
+      "timestamp": "2027-01-02T09:28:46.737379+00:00"
     }
   ]
 }
